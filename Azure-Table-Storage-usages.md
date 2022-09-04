@@ -1,4 +1,4 @@
-#### Basic Setup
+# Basic Setup
 First of all we specify TableEntity for a table. To do that - there is a macros library: https://github.com/MyJetTools/table-storage-entity
 
 ```Toml
@@ -23,22 +23,22 @@ let table_storage: TableStorage<TestTableEntity> =
     TableStorage::new(connection_string, "TestTable".to_string());
 ```
 
-#### Manipulations with tables
+# Manipulations with tables
 
-##### Crate Table
+## Crate Table
 ```Rust
 
 let result = table_storage.crate_table().await;
 ```
 
 
-##### Crate Table if not exists
+## Crate Table if not exists
 ```Rust
 let result = table_storage.crate_table_if_not_exists().await;
 ```
 
 
-##### Get list of tables
+## Get list of tables
 ```Rust
 
 if let Some(mut table_names_chunk) = table_storage.get_table_list().await? {
