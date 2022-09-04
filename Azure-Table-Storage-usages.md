@@ -80,3 +80,9 @@ table_storage
     .insert_or_replace_entity(&entity)
     .await?;
 ```
+
+### Delete Entity
+
+```Rust
+let result = table_storage.delete_entity("Test", "Test2").await;
+```
