@@ -86,3 +86,7 @@ table_storage
 ```Rust
 let result = table_storage.delete_entity("Test", "Test2").await;
 ```
+
+
+### Errors
+https://github.com/MyJetTools/my-azure-storage/blob/main/src/table_storage/table_storage_error.rs
