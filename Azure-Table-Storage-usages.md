@@ -25,20 +25,20 @@ let table_storage: TableStorage<TestTableEntity> =
 
 # Manipulations with tables
 
-## Crate Table
+### Crate Table
 ```Rust
 
 let result = table_storage.crate_table().await;
 ```
 
 
-## Crate Table if not exists
+### Crate Table if not exists
 ```Rust
 let result = table_storage.crate_table_if_not_exists().await;
 ```
 
 
-## Get list of tables
+### Get list of tables
 ```Rust
 
 if let Some(mut table_names_chunk) = table_storage.get_table_list().await? {
