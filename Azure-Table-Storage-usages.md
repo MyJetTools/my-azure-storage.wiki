@@ -90,3 +90,7 @@ let result = table_storage.delete_entity("Test", "Test2").await;
 
 ### Errors
 https://github.com/MyJetTools/my-azure-storage/blob/main/src/table_storage/table_storage_error.rs
+
+* FlUrl Errors - means errors are in HTTP Level;
+* Other - means we did not consider some use case. This means improvements would be in order;
+
