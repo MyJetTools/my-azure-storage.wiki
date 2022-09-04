@@ -48,3 +48,35 @@ if let Some(mut table_names_chunk) = table_storage.get_table_list().await? {
 }
 ```
 
+# Manipulations with entities
+
+
+### Insert Entity
+
+```Rust
+let entity = TestTableEntity {
+    partition_key: "Test".to_string(),
+    row_key: "Test".to_string(),
+    timestamp: None,
+    id: "Test".to_string(),
+};
+
+table_storage
+    .insert_entity(&entity)
+    .await?;
+```
+
+### Insert or Replace Entity
+
+```Rust
+let entity = TestTableEntity {
+    partition_key: "Test".to_string(),
+    row_key: "Test".to_string(),
+    timestamp: None,
+    id: "Test".to_string(),
+};
+
+table_storage
+    .insert_or_replace_entity(&entity)
+    .await?;
+```
